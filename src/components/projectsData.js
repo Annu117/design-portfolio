@@ -6,7 +6,7 @@ const projects = [
       category: "ai",
       type: "pdf",
       thumbnailUrl: "/assets/thumbnail/mood_tales.png",
-      contentUrl: "https://www.canva.com/design/DAGeoLdUniI/qYlI0nqd2mP-uKZpWeS3fw/view",
+      contentUrl: "https://canva.link/agskupiks8feml4",
     },
     {
       id: 2,
